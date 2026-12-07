@@ -20,7 +20,7 @@ at the time this README was generated.
 | Tool     | Version |
 |----------|---------|
 | Node.js  | `22.23.5` (LTS 22) |
-| Composer | `2.11.2` |
+| Composer | `2.11.3` |
 | Git      | Alpine latest |
 
 ## PHP Extensions
